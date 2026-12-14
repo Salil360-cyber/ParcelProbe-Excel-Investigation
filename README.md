@@ -2,6 +2,8 @@
 
 Excel-only investigation of why Amazon.in seller orders get cancelled or returned, and which orders need action now.
 
+> **How this was built:** with AI assistance. AI tools (such as Claude, ChatGPT or Gemini) helped with the code, formulas, data and documentation. Author: Salil Gokhale.
+
 ## Data
 
 [E-Commerce Sales Dataset](https://www.kaggle.com/datasets/thedevastator/unlock-profits-with-e-commerce-sales-data) (Kaggle, The Devastator), file `Amazon Sale Report.csv`: a clothing seller's Amazon.in order report with 128,975 order lines (120,378 orders), 31 Mar – 29 Jun 2022. Not included here; download it from Kaggle. No simulated data is used.
