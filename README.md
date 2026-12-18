@@ -8,7 +8,9 @@ Excel-only investigation of why Amazon.in seller orders get cancelled or returne
 
 [E-Commerce Sales Dataset](https://www.kaggle.com/datasets/thedevastator/unlock-profits-with-e-commerce-sales-data) (Kaggle, The Devastator), file `Amazon Sale Report.csv`: a clothing seller's Amazon.in order report with 128,975 order lines (120,378 orders), 31 Mar – 29 Jun 2022. Not included here; download it from Kaggle. No simulated data is used.
 
-## Workbook
+> **Status:** the full workbook (`.xlsx` with the PivotTables, slicers and Case_Tracker) is **not uploaded to this repo yet**. Only the lookup tables are here (`ParcelProbe_Lookups.xlsx`). The sheet list below is the workbook design. To rebuild it, download the Kaggle file above and follow the case rules.
+
+## Workbook design
 
 | Sheet | What it does |
 |---|---|
